@@ -1,0 +1,32 @@
+name: SemVer policy tests
+
+on:
+  push:
+    paths:
+      - 'semver/**'
+      - '.github/workflows/semver-bump-policy.yml'
+      - '.github/workflows/semver-policy-tests.yml'
+  pull_request:
+    paths:
+      - 'semver/**'
+      - '.github/workflows/semver-bump-policy.yml'
+      - '.github/workflows/semver-policy-tests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  semver-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Run SemVer bump checker unit tests
+        run: python3 -m unittest discover -s semver -p 'test_*.py' -v
+      - name: Self-check SEMVER-025/026 on repository changes
+        if: github.event_name == 'pull_request'
+        run: python3 semver/check_bump.py --root . --base "${{ github.event.pull_request.base.sha }}" --head "${{ github.event.pull_request.head.sha }}"
