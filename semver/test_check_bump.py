@@ -109,6 +109,25 @@ class TestCheckBump(unittest.TestCase):
             staged_pass = check_bump.check_bump_against_base(root, staged=True)
             self.assertTrue(staged_pass["ok"])
 
+    def test_worktree_head_resolves_merge_base_against_head(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = _init_repo(Path(td), policy=self._policy())
+            _git(root, "checkout", "-b", "ticket/003-worktree-mode")
+            (root / "src" / "main.py").write_text("x = 99\n", encoding="utf-8")
+
+            fail_res = check_bump.check_bump_against_base(root, base="main", head="WORKTREE")
+            self.assertFalse(fail_res["ok"])
+            self.assertTrue(any(f["code"] == "SEMVER-025" for f in fail_res["findings"]))
+
+            bump_res = check_bump.apply_bump(root, part="patch")
+            self.assertTrue(bump_res["ok"])
+            self.assertEqual(bump_res["new_version"], "1.0.1")
+
+            pass_res = check_bump.check_bump_against_base(root, base="main", head="WORKTREE")
+            self.assertTrue(pass_res["ok"])
+            self.assertEqual(pass_res["status"], "ok")
+            self.assertEqual(pass_res["findings"], [])
+
 
 if __name__ == "__main__":
     unittest.main()

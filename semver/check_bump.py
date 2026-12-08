@@ -512,7 +512,8 @@ def check_bump_against_base(
         head_ref = "STAGED"
     else:
         target_base = base or "origin/main"
-        rc_mb, mb_out, mb_err = _run_git(root, "merge-base", target_base, head)
+        merge_head = "HEAD" if head == "WORKTREE" else head
+        rc_mb, mb_out, mb_err = _run_git(root, "merge-base", target_base, merge_head)
         if rc_mb != 0:
             return {"ok": False, "status": "git_error", "findings": [_finding("SEMVER-025", mb_err.strip(), primary)]}
         merge_base = mb_out.strip()
