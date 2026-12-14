@@ -1,7 +1,7 @@
 # maskservice
 
 [![Organization](https://img.shields.io/badge/GitHub-maskservice-black.svg)](https://github.com/maskservice)
-[![Projects](https://img.shields.io/badge/projects-43-blue.svg)](https://github.com/maskservice?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-54-blue.svg)](https://github.com/maskservice?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Mask service firmware, calibration tooling and deployment automation.
@@ -17,17 +17,28 @@ Mask service firmware, calibration tooling and deployment automation.
 | [archive](https://github.com/maskservice/archive) · [www](https://maskservice.github.io/archive/) | Archive | HTML |
 | [boardnet-digital-twin](https://github.com/maskservice/boardnet-digital-twin) · [www](https://maskservice.github.io/boardnet-digital-twin/) | Contract-level BoardNet/OqlOS digital twin | Python |
 | [bootloader](https://github.com/maskservice/bootloader) · [www](https://maskservice.github.io/bootloader/) | Device startup, hardware profiles and versioned configuration controlled by MaskFleet | Python |
-| [c2004](https://github.com/maskservice/c2004) · [www](https://maskservice.github.io/c2004/) | C2004 monorepo workspace metadata; runtime packages live in subprojects. | TypeScript |
+| [c2004](https://github.com/maskservice/c2004) · [www](https://maskservice.github.io/c2004/) | C2004 monorepo workspace metadata; runtime packages live in subprojects. | Python |
 | [c2004-firmware](https://github.com/maskservice/c2004-firmware) · [www](https://maskservice.github.io/c2004-firmware/) | C2004 Firmware | Python |
 | [c2004-uribus](https://github.com/maskservice/c2004-uribus) · [www](https://maskservice.github.io/c2004-uribus/) | Single-exporter opt-in, fail-open UriBus (uritime.urtlog.record/v2) bridge for c2004 | Python |
 | [confignet](https://github.com/maskservice/confignet) · [www](https://maskservice.github.io/confignet/) | Confignet | Python |
+| [connect-config](https://github.com/maskservice/connect-config) · [www](https://maskservice.github.io/connect-config/) | Connect Config UI module extracted from maskservice/c2004 (Wave 2D) | TypeScript |
+| [connect-data](https://github.com/maskservice/connect-data) · [www](https://maskservice.github.io/connect-data/) | Connect Data UI + FastAPI CQRS backend extracted from maskservice/c2004 (Wave 2C) | TypeScript |
+| [connect-devtools](https://github.com/maskservice/connect-devtools) · [www](https://maskservice.github.io/connect-devtools/) | Connect DevTools backend + frontend module extracted from maskservice/c2004 (Wave 2C) | Python |
+| [connect-doctor](https://github.com/maskservice/connect-doctor) · [www](https://maskservice.github.io/connect-doctor/) | Connect Doctor diagnostics module extracted from maskservice/c2004 (Wave 2D) | TypeScript |
+| [connect-help](https://github.com/maskservice/connect-help) · [www](https://maskservice.github.io/connect-help/) | Connect Help UI module extracted from maskservice/c2004 (Wave 2D) | TypeScript |
 | [connect-id](https://github.com/maskservice/connect-id) · [www](https://maskservice.github.io/connect-id/) | Connect Id | TypeScript |
+| [connect-live-protocol](https://github.com/maskservice/connect-live-protocol) · [www](https://maskservice.github.io/connect-live-protocol/) | Connect Live Protocol backend + frontend module extracted from maskservice/c2004 (Wave 2C) | TypeScript |
 | [connect-manager](https://github.com/maskservice/connect-manager) · [www](https://maskservice.github.io/connect-manager/) | Connect Manager | TypeScript |
+| [connect-menu](https://github.com/maskservice/connect-menu) · [www](https://maskservice.github.io/connect-menu/) | Connect Menu backend + frontend umbrella module extracted from maskservice/c2004 (Wave 2C) | TypeScript |
 | [connect-oql](https://github.com/maskservice/connect-oql) · [www](https://maskservice.github.io/connect-oql/) | Connect Oql | Python |
+| [connect-oql-system](https://github.com/maskservice/connect-oql-system) · [www](https://maskservice.github.io/connect-oql-system/) | Connect OQL System (HUI manual test) frontend module extracted from maskservice/c2004 (Wave 2C) | TypeScript |
 | [connect-protocol](https://github.com/maskservice/connect-protocol) · [www](https://maskservice.github.io/connect-protocol/) | Connect Protocol | Python |
+| [connect-reports](https://github.com/maskservice/connect-reports) · [www](https://maskservice.github.io/connect-reports/) | Connect Reports frontend module extracted from maskservice/c2004 (Wave 2C) | TypeScript |
+| [connect-router](https://github.com/maskservice/connect-router) · [www](https://maskservice.github.io/connect-router/) | Connect Router UI module extracted from maskservice/c2004 (Wave 2D) | TypeScript |
 | [connect-runtime](https://github.com/maskservice/connect-runtime) · [www](https://maskservice.github.io/connect-runtime/) | Connect Runtime | Python |
 | [connect-template](https://github.com/maskservice/connect-template) · [www](https://maskservice.github.io/connect-template/) | Connect Template | Python |
 | [connect-test](https://github.com/maskservice/connect-test) · [www](https://maskservice.github.io/connect-test/) | Connect Test | TypeScript |
+| [connect-workshop](https://github.com/maskservice/connect-workshop) · [www](https://maskservice.github.io/connect-workshop/) | Connect Workshop UI module extracted from maskservice/c2004 (Wave 2D) | TypeScript |
 | [contracts-types](https://github.com/maskservice/contracts-types) · [www](https://maskservice.github.io/contracts-types/) | Contracts Types | TypeScript |
 | [core](https://github.com/maskservice/core) · [www](https://maskservice.github.io/core/) | Shared system runtime and contracts for MaskService devices | Python |
 | [deploy](https://github.com/maskservice/deploy) · [www](https://maskservice.github.io/deploy/) | Deploy | Python |
@@ -61,7 +72,7 @@ Mask service firmware, calibration tooling and deployment automation.
 
 ## Statystyki
 
-- **Łącznie projektów**: 42
+- **Łącznie projektów**: 53
 - **Strony projektów**: `https://maskservice.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-14_
