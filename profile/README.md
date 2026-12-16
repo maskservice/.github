@@ -1,7 +1,7 @@
 # maskservice
 
 [![Organization](https://img.shields.io/badge/GitHub-maskservice-black.svg)](https://github.com/maskservice)
-[![Projects](https://img.shields.io/badge/projects-71-blue.svg)](https://github.com/maskservice?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-72-blue.svg)](https://github.com/maskservice?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Mask service firmware, calibration tooling and deployment automation.
@@ -17,6 +17,7 @@ Mask service firmware, calibration tooling and deployment automation.
 | [archive](https://github.com/maskservice/archive) · [www](https://maskservice.github.io/archive/) | Archive | HTML |
 | [boardnet-digital-twin](https://github.com/maskservice/boardnet-digital-twin) · [www](https://maskservice.github.io/boardnet-digital-twin/) | Contract-level BoardNet/OqlOS digital twin | Python |
 | [bootloader](https://github.com/maskservice/bootloader) · [www](https://maskservice.github.io/bootloader/) | Device startup, hardware profiles and versioned configuration controlled by MaskFleet | Python |
+| [c20-api](https://github.com/maskservice/c20-api) · [www](https://maskservice.github.io/c20-api/) | Read-only C20 REST diagnostics and Model Context Protocol server | Python |
 | [c2004](https://github.com/maskservice/c2004) · [www](https://maskservice.github.io/c2004/) | C2004 monorepo workspace metadata; runtime packages live in subprojects. | Python |
 | [c2004-client-cli](https://github.com/maskservice/c2004-client-cli) · [www](https://maskservice.github.io/c2004-client-cli/) | C2004 Client Cli | Shell |
 | [c2004-debugger](https://github.com/maskservice/c2004-debugger) · [www](https://maskservice.github.io/c2004-debugger/) | Multi-node telemetry and log debugger for C2004 (DisplayNet & StackNet) | Python |
@@ -89,7 +90,7 @@ Mask service firmware, calibration tooling and deployment automation.
 
 ## Statystyki
 
-- **Łącznie projektów**: 70
+- **Łącznie projektów**: 71
 - **Strony projektów**: `https://maskservice.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-16_
