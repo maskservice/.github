@@ -74,7 +74,7 @@ Mask service firmware, calibration tooling and deployment automation.
 | [module-runtime-ts](https://github.com/maskservice/module-runtime-ts) · [www](https://maskservice.github.io/module-runtime-ts/) | Module Runtime Ts | TypeScript |
 | [operational-oql](https://github.com/maskservice/operational-oql) · [www](https://maskservice.github.io/operational-oql/) | Operational DSL based on OQL for cross-layer TypeScript/Node tasks. | TypeScript |
 | [oql-store](https://github.com/maskservice/oql-store) · [www](https://maskservice.github.io/oql-store/) | One SQLite-backed module storing OQL scenario + external files, exposed via one access-controlled API (ready for future OQL ALLOW/DENY… | Python |
-| [pay-mask-services](https://github.com/maskservice/pay-mask-services) · [www](https://maskservice.github.io/pay-mask-services/) | Payment and subscription channel (pay.mask.services) routed via api.prototypowanie.pl | PHP |
+| [pay-mask-services](https://github.com/maskservice/pay-mask-services) · [www](https://maskservice.github.io/pay-mask-services/) | Pay Mask Services | PHP |
 | [recovery-images](https://github.com/maskservice/recovery-images) · [www](https://maskservice.github.io/recovery-images/) | Recovery Images | — |
 | [redeploy](https://github.com/maskservice/redeploy) · [www](https://maskservice.github.io/redeploy/) | Redeploy | Python |
 | [rp2040-keyboard](https://github.com/maskservice/rp2040-keyboard) · [www](https://maskservice.github.io/rp2040-keyboard/) | Complete solution for RP2040-One based USB HID keypad with rotary encoder | Python |
@@ -94,4 +94,4 @@ Mask service firmware, calibration tooling and deployment automation.
 - **Łącznie projektów**: 72
 - **Strony projektów**: `https://maskservice.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-21_
+_Ostatnia aktualizacja: 2026-12-22_
