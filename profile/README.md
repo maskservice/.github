@@ -1,7 +1,7 @@
 # maskservice
 
 [![Organization](https://img.shields.io/badge/GitHub-maskservice-black.svg)](https://github.com/maskservice)
-[![Projects](https://img.shields.io/badge/projects-73-blue.svg)](https://github.com/maskservice?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-74-blue.svg)](https://github.com/maskservice?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Mask service firmware, calibration tooling and deployment automation.
@@ -77,6 +77,7 @@ Mask service firmware, calibration tooling and deployment automation.
 | [pay-mask-services](https://github.com/maskservice/pay-mask-services) · [www](https://maskservice.github.io/pay-mask-services/) | Pay Mask Services | PHP |
 | [recovery-images](https://github.com/maskservice/recovery-images) · [www](https://maskservice.github.io/recovery-images/) | Recovery Images | — |
 | [redeploy](https://github.com/maskservice/redeploy) · [www](https://maskservice.github.io/redeploy/) | Redeploy | Python |
+| [report](https://github.com/maskservice/report) · [www](https://maskservice.github.io/report/) | Raporty i analizy obejmujące całą organizację maskservice | Python |
 | [rp2040-keyboard](https://github.com/maskservice/rp2040-keyboard) · [www](https://maskservice.github.io/rp2040-keyboard/) | Complete solution for RP2040-One based USB HID keypad with rotary encoder | Python |
 | [stacknet](https://github.com/maskservice/stacknet) · [www](https://maskservice.github.io/stacknet/) | StackNet host control CLI (m122ctl) and controller configuration tools | C |
 | [stacknet-digital-twin](https://github.com/maskservice/stacknet-digital-twin) · [www](https://maskservice.github.io/stacknet-digital-twin/) | Contract-level StackNet/CoreS3 digital twin | Python |
@@ -91,7 +92,7 @@ Mask service firmware, calibration tooling and deployment automation.
 
 ## Statystyki
 
-- **Łącznie projektów**: 72
+- **Łącznie projektów**: 73
 - **Strony projektów**: `https://maskservice.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-23_
