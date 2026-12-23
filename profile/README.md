@@ -79,7 +79,7 @@ Mask service firmware, calibration tooling and deployment automation.
 | [redeploy](https://github.com/maskservice/redeploy) · [www](https://maskservice.github.io/redeploy/) | Redeploy | Python |
 | [report](https://github.com/maskservice/report) · [www](https://maskservice.github.io/report/) | Report | Python |
 | [rp2040-keyboard](https://github.com/maskservice/rp2040-keyboard) · [www](https://maskservice.github.io/rp2040-keyboard/) | Complete solution for RP2040-One based USB HID keypad with rotary encoder | Python |
-| [stacknet](https://github.com/maskservice/stacknet) · [www](https://maskservice.github.io/stacknet/) | StackNet host control CLI (m122ctl) and controller configuration tools | C |
+| [stacknet](https://github.com/maskservice/stacknet) · [www](https://maskservice.github.io/stacknet/) | StackNet host control CLI (m122ctl) and controller configuration tools | Python |
 | [stacknet-digital-twin](https://github.com/maskservice/stacknet-digital-twin) · [www](https://maskservice.github.io/stacknet-digital-twin/) | Stacknet Digital Twin | Python |
 | [tests](https://github.com/maskservice/tests) · [www](https://maskservice.github.io/tests/) | Tests | Python |
 | [ui-components](https://github.com/maskservice/ui-components) · [www](https://maskservice.github.io/ui-components/) | Ui Components | TypeScript |
