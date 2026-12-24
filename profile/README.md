@@ -95,4 +95,4 @@ Mask service firmware, calibration tooling and deployment automation.
 - **Łącznie projektów**: 73
 - **Strony projektów**: `https://maskservice.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-23_
+_Ostatnia aktualizacja: 2026-12-24_
