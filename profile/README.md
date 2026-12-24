@@ -17,15 +17,15 @@ Mask service firmware, calibration tooling and deployment automation.
 | [archive](https://github.com/maskservice/archive) · [www](https://maskservice.github.io/archive/) | Archive | HTML |
 | [boardnet-digital-twin](https://github.com/maskservice/boardnet-digital-twin) · [www](https://maskservice.github.io/boardnet-digital-twin/) | Contract-level BoardNet/OqlOS digital twin | Python |
 | [bootloader](https://github.com/maskservice/bootloader) · [www](https://maskservice.github.io/bootloader/) | Device startup, hardware profiles and versioned configuration controlled by MaskFleet | Python |
-| [c20-api](https://github.com/maskservice/c20-api) · [www](https://maskservice.github.io/c20-api/) | C20 Api | Python |
+| [c20-api](https://github.com/maskservice/c20-api) · [www](https://maskservice.github.io/c20-api/) | Read-only C20 REST diagnostics and Model Context Protocol server | Python |
 | [c2004](https://github.com/maskservice/c2004) · [www](https://maskservice.github.io/c2004/) | C2004 monorepo workspace metadata; runtime packages live in subprojects. | Python |
 | [c2004-client-cli](https://github.com/maskservice/c2004-client-cli) · [www](https://maskservice.github.io/c2004-client-cli/) | C2004 Client Cli | Shell |
 | [c2004-debugger](https://github.com/maskservice/c2004-debugger) · [www](https://maskservice.github.io/c2004-debugger/) | Multi-node telemetry and log debugger for C2004 (DisplayNet & StackNet) | Python |
 | [c2004-desktop](https://github.com/maskservice/c2004-desktop) · [www](https://maskservice.github.io/c2004-desktop/) | Identification Service — Tauri Desktop Application | Rust |
 | [c2004-docs-site](https://github.com/maskservice/c2004-docs-site) · [www](https://maskservice.github.io/c2004-docs-site/) | C2004 Identification System — Project Documentation & Downloads | JavaScript |
 | [c2004-firmware](https://github.com/maskservice/c2004-firmware) · [www](https://maskservice.github.io/c2004-firmware/) | C2004 Firmware | Python |
-| [c2004-firmware-service](https://github.com/maskservice/c2004-firmware-service) · [www](https://maskservice.github.io/c2004-firmware-service/) | C2004 Firmware Service | HTML |
-| [c2004-models](https://github.com/maskservice/c2004-models) · [www](https://maskservice.github.io/c2004-models/) | C2004 Models | Python |
+| [c2004-firmware-service](https://github.com/maskservice/c2004-firmware-service) · [www](https://maskservice.github.io/c2004-firmware-service/) | C2004 Firmware Service | Python |
+| [c2004-models](https://github.com/maskservice/c2004-models) · [www](https://maskservice.github.io/c2004-models/) | Shared Python domain entities, enums, commands, and events for C2004 | Python |
 | [c2004-monitor](https://github.com/maskservice/c2004-monitor) · [www](https://maskservice.github.io/c2004-monitor/) | C2004 Monitor | Python |
 | [c2004-monitoring](https://github.com/maskservice/c2004-monitoring) · [www](https://maskservice.github.io/c2004-monitoring/) | C2004 Monitoring | Python |
 | [c2004-uribus](https://github.com/maskservice/c2004-uribus) · [www](https://maskservice.github.io/c2004-uribus/) | Single-exporter opt-in, fail-open UriBus (uritime.urtlog.record/v2) bridge for c2004 | Python |
@@ -36,10 +36,10 @@ Mask service firmware, calibration tooling and deployment automation.
 | [connect-doctor](https://github.com/maskservice/connect-doctor) · [www](https://maskservice.github.io/connect-doctor/) | Diagnostics project for routing, frontend page, and API failure decisions. | TypeScript |
 | [connect-encoder](https://github.com/maskservice/connect-encoder) · [www](https://maskservice.github.io/connect-encoder/) | Connect Encoder | Python |
 | [connect-help](https://github.com/maskservice/connect-help) · [www](https://maskservice.github.io/connect-help/) | Connect Help | TypeScript |
-| [connect-id](https://github.com/maskservice/connect-id) · [www](https://maskservice.github.io/connect-id/) | Connect Id | TypeScript |
+| [connect-id](https://github.com/maskservice/connect-id) · [www](https://maskservice.github.io/connect-id/) | Connect Id | Python |
 | [connect-live-protocol](https://github.com/maskservice/connect-live-protocol) · [www](https://maskservice.github.io/connect-live-protocol/) | Connect Live Protocol | TypeScript |
 | [connect-manager](https://github.com/maskservice/connect-manager) · [www](https://maskservice.github.io/connect-manager/) | Connect Manager | Python |
-| [connect-menu](https://github.com/maskservice/connect-menu) · [www](https://maskservice.github.io/connect-menu/) | Connect Menu | TypeScript |
+| [connect-menu](https://github.com/maskservice/connect-menu) · [www](https://maskservice.github.io/connect-menu/) | Connect Menu | Python |
 | [connect-oql](https://github.com/maskservice/connect-oql) · [www](https://maskservice.github.io/connect-oql/) | Connect Oql | Python |
 | [connect-oql-system](https://github.com/maskservice/connect-oql-system) · [www](https://maskservice.github.io/connect-oql-system/) | Connect Oql System | TypeScript |
 | [connect-protocol](https://github.com/maskservice/connect-protocol) · [www](https://maskservice.github.io/connect-protocol/) | Connect Protocol | Python |
@@ -49,16 +49,16 @@ Mask service firmware, calibration tooling and deployment automation.
 | [connect-template](https://github.com/maskservice/connect-template) · [www](https://maskservice.github.io/connect-template/) | Connect Template | Python |
 | [connect-template2](https://github.com/maskservice/connect-template2) · [www](https://maskservice.github.io/connect-template2/) | Connect Template2 | TypeScript |
 | [connect-test](https://github.com/maskservice/connect-test) · [www](https://maskservice.github.io/connect-test/) | Connect Test | TypeScript |
-| [connect-test-device](https://github.com/maskservice/connect-test-device) · [www](https://maskservice.github.io/connect-test-device/) | Connect Test Device | TypeScript |
+| [connect-test-device](https://github.com/maskservice/connect-test-device) · [www](https://maskservice.github.io/connect-test-device/) | Connect Test Device | Python |
 | [connect-test-full](https://github.com/maskservice/connect-test-full) · [www](https://maskservice.github.io/connect-test-full/) | Connect Test Full | TypeScript |
-| [connect-test-protocol](https://github.com/maskservice/connect-test-protocol) · [www](https://maskservice.github.io/connect-test-protocol/) | Connect Test Protocol | TypeScript |
+| [connect-test-protocol](https://github.com/maskservice/connect-test-protocol) · [www](https://maskservice.github.io/connect-test-protocol/) | Connect Test Protocol | Python |
 | [connect-workshop](https://github.com/maskservice/connect-workshop) · [www](https://maskservice.github.io/connect-workshop/) | Connect Workshop | TypeScript |
 | [contracts-types](https://github.com/maskservice/contracts-types) · [www](https://maskservice.github.io/contracts-types/) | Contracts Types | Python |
 | [core](https://github.com/maskservice/core) · [www](https://maskservice.github.io/core/) | Shared system runtime and contracts for MaskService devices | Python |
 | [deploy](https://github.com/maskservice/deploy) · [www](https://maskservice.github.io/deploy/) | Deploy | Python |
 | [discovery](https://github.com/maskservice/discovery) · [www](https://maskservice.github.io/discovery/) | Dynamic, identity-checked addressing for MaskService devices (StackNet, BoardNet, DisplayNet, MaskFleet) | Python |
 | [displaynet](https://github.com/maskservice/displaynet) · [www](https://maskservice.github.io/displaynet/) | Displaynet | Python |
-| [domains](https://github.com/maskservice/domains) · [www](https://maskservice.github.io/domains/) | Domains | Python |
+| [domains](https://github.com/maskservice/domains) · [www](https://maskservice.github.io/domains/) | Registry of MaskService devices: stable names (stacknet01), local domains, MAC identity and live IPs | Python |
 | [firmware](https://github.com/maskservice/firmware) · [www](https://maskservice.github.io/firmware/) | C20 Multi-Platform Firmware — workspace root | Python |
 | [firmware-sim-contracts](https://github.com/maskservice/firmware-sim-contracts) · [www](https://maskservice.github.io/firmware-sim-contracts/) | Shared API and WebSocket contract suite for C2004 firmware and firmware-sim | Python |
 | [fleet](https://github.com/maskservice/fleet) · [www](https://maskservice.github.io/fleet/) | Fleet | Python |
