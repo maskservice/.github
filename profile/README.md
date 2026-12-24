@@ -38,7 +38,7 @@ Mask service firmware, calibration tooling and deployment automation.
 | [connect-help](https://github.com/maskservice/connect-help) · [www](https://maskservice.github.io/connect-help/) | Connect Help | TypeScript |
 | [connect-id](https://github.com/maskservice/connect-id) · [www](https://maskservice.github.io/connect-id/) | Connect Id | TypeScript |
 | [connect-live-protocol](https://github.com/maskservice/connect-live-protocol) · [www](https://maskservice.github.io/connect-live-protocol/) | Connect Live Protocol | TypeScript |
-| [connect-manager](https://github.com/maskservice/connect-manager) · [www](https://maskservice.github.io/connect-manager/) | Connect Manager | TypeScript |
+| [connect-manager](https://github.com/maskservice/connect-manager) · [www](https://maskservice.github.io/connect-manager/) | Connect Manager | Python |
 | [connect-menu](https://github.com/maskservice/connect-menu) · [www](https://maskservice.github.io/connect-menu/) | Connect Menu | TypeScript |
 | [connect-oql](https://github.com/maskservice/connect-oql) · [www](https://maskservice.github.io/connect-oql/) | Connect Oql | Python |
 | [connect-oql-system](https://github.com/maskservice/connect-oql-system) · [www](https://maskservice.github.io/connect-oql-system/) | Connect Oql System | TypeScript |
