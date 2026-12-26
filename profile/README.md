@@ -74,7 +74,7 @@ Mask service firmware, calibration tooling and deployment automation.
 | [module-runtime-ts](https://github.com/maskservice/module-runtime-ts) · [www](https://maskservice.github.io/module-runtime-ts/) | Module Runtime Ts | Python |
 | [operational-oql](https://github.com/maskservice/operational-oql) · [www](https://maskservice.github.io/operational-oql/) | Operational DSL based on OQL for cross-layer TypeScript/Node tasks. | Python |
 | [oql-store](https://github.com/maskservice/oql-store) · [www](https://maskservice.github.io/oql-store/) | One SQLite-backed module storing OQL scenario + external files, exposed via one access-controlled API (ready for future OQL ALLOW/DENY… | Python |
-| [pay-mask-services](https://github.com/maskservice/pay-mask-services) · [www](https://maskservice.github.io/pay-mask-services/) | Pay Mask Services | PHP |
+| [pay-mask-services](https://github.com/maskservice/pay-mask-services) · [www](https://maskservice.github.io/pay-mask-services/) | Pay Mask Services | Python |
 | [recovery-images](https://github.com/maskservice/recovery-images) · [www](https://maskservice.github.io/recovery-images/) | Recovery Images | — |
 | [redeploy](https://github.com/maskservice/redeploy) · [www](https://maskservice.github.io/redeploy/) | Redeploy | Python |
 | [report](https://github.com/maskservice/report) · [www](https://maskservice.github.io/report/) | Report | Python |
@@ -95,4 +95,4 @@ Mask service firmware, calibration tooling and deployment automation.
 - **Łącznie projektów**: 73
 - **Strony projektów**: `https://maskservice.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-25_
+_Ostatnia aktualizacja: 2026-12-26_
