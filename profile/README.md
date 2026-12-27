@@ -55,8 +55,8 @@ Mask service firmware, calibration tooling and deployment automation.
 | [connect-workshop](https://github.com/maskservice/connect-workshop) · [www](https://maskservice.github.io/connect-workshop/) | Connect Workshop | Python |
 | [contracts-types](https://github.com/maskservice/contracts-types) · [www](https://maskservice.github.io/contracts-types/) | Contracts Types | Python |
 | [core](https://github.com/maskservice/core) · [www](https://maskservice.github.io/core/) | Shared system runtime and contracts for MaskService devices | Python |
-| [deploy](https://github.com/maskservice/deploy) · [www](https://maskservice.github.io/deploy/) | Deploy | Python |
-| [discovery](https://github.com/maskservice/discovery) · [www](https://maskservice.github.io/discovery/) | Discovery | Python |
+| [deploy](https://github.com/maskservice/deploy) · [www](https://maskservice.github.io/deploy/) | C2004 modular deployment framework supporting multiple strategies, devices, and environments | Python |
+| [discovery](https://github.com/maskservice/discovery) · [www](https://maskservice.github.io/discovery/) | Dynamic, identity-checked addressing for MaskService devices (StackNet, BoardNet, DisplayNet, MaskFleet) | Python |
 | [displaynet](https://github.com/maskservice/displaynet) · [www](https://maskservice.github.io/displaynet/) | Displaynet | Python |
 | [domains](https://github.com/maskservice/domains) · [www](https://maskservice.github.io/domains/) | Registry of MaskService devices: stable names (stacknet01), local domains, MAC identity and live IPs | Python |
 | [firmware](https://github.com/maskservice/firmware) · [www](https://maskservice.github.io/firmware/) | C20 Multi-Platform Firmware — workspace root | Python |
