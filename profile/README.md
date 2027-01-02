@@ -16,7 +16,7 @@ Mask service firmware, calibration tooling and deployment automation.
 |---------|------|-------|
 | [archive](https://github.com/maskservice/archive) · [www](https://maskservice.github.io/archive/) | Archive | HTML |
 | [boardnet-digital-twin](https://github.com/maskservice/boardnet-digital-twin) · [www](https://maskservice.github.io/boardnet-digital-twin/) | Contract-level BoardNet/OqlOS digital twin | Python |
-| [bootloader](https://github.com/maskservice/bootloader) · [www](https://maskservice.github.io/bootloader/) | Bootloader | Python |
+| [bootloader](https://github.com/maskservice/bootloader) · [www](https://maskservice.github.io/bootloader/) | Device startup, hardware profiles and versioned configuration controlled by MaskFleet | Python |
 | [c20-api](https://github.com/maskservice/c20-api) · [www](https://maskservice.github.io/c20-api/) | Read-only C20 REST diagnostics and Model Context Protocol server | Python |
 | [c2004](https://github.com/maskservice/c2004) · [www](https://maskservice.github.io/c2004/) | C2004 monorepo workspace metadata; runtime packages live in subprojects. | Python |
 | [c2004-client-cli](https://github.com/maskservice/c2004-client-cli) · [www](https://maskservice.github.io/c2004-client-cli/) | C2004 Client Cli | Python |
@@ -95,4 +95,4 @@ Mask service firmware, calibration tooling and deployment automation.
 - **Łącznie projektów**: 73
 - **Strony projektów**: `https://maskservice.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2027-01-01_
+_Ostatnia aktualizacja: 2027-01-02_
